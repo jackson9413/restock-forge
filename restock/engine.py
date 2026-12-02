@@ -206,7 +206,10 @@ def compute_item(item: Dict[str, Any], s: Dict[str, Any], z: float) -> Dict[str,
     if unit_cost and unit_cost > 0 and annual_demand > 0 and s["holding_rate"] > 0 and s["order_cost"] > 0:
         eoq = math.sqrt(2.0 * annual_demand * s["order_cost"] / (s["holding_rate"] * unit_cost))
 
-    if eoq > 0:
+    if net_required <= 0:
+        # Inventory is at or above the reorder point: the policy says do not order.
+        qty = 0.0
+    elif eoq > 0:
         qty = max(net_required, min(target_qty, eoq))
     else:
         qty = target_qty

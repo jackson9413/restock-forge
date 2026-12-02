@@ -18,7 +18,7 @@ review_period_days: 7
 sku,name,category,supplier,on_hand,on_order,unit_cost,sale_price,lead_time_days,daily_demand,history,moq,case_pack,shelf_life_days
 HSE-001,Claw hammer,Hand tools,Summit Supply,24,0,12.50,29.99,7,,1;2;1;0;2;1;1;3;2;1;1;2;1;2,1,1,
 HSE-002,Screwdriver set,Hand tools,Summit Supply,18,0,9.75,22.50,7,,0;1;1;0;1;2;1;0;1;1;0;1;1;1,1,1,
-ELC-010,20m extension lead,Electrical,VoltEdge,24,0,18.00,44.00,10,,2;3;1;2;2;4;2;3;1;2;2;3;2;2,2,2,
+ELC-010,20m extension lead,Electrical,VoltEdge,23,0,18.00,44.00,10,,2;3;1;2;2;4;2;3;1;2;2;3;2;2,2,2,
 ELC-015,Outdoor socket,Electrical,VoltEdge,12,0,22.50,54.00,10,,1;0;1;0;1;1;0;1;0;0;1;1;0;1,1,1,
 FST-100,Wood screws box,Fixings,Fastenal Co,33,0,6.20,11.99,5,,7;6;8;5;7;6;6;7;5;6;7;6;8;6,5,10,
 FST-110,Wall plugs box,Fixings,Fastenal Co,25,0,4.10,8.50,5,,9;10;8;9;9;11;8;9;10;9;8;9;9;10,10,20,

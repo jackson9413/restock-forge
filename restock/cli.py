@@ -59,8 +59,8 @@ def cmd_analyze(args: argparse.Namespace) -> int:
         print("  [%s] %s - %s" % (f["severity"].upper(), f["title"], f["evidence"]))
     if args.markdown:
         _write(args.markdown, exporters.to_markdown(result))
-    if args.json:
-        _write(args.json, exporters.to_json(result))
+    if args.json_path:
+        _write(args.json_path, exporters.to_json(result))
     if args.po:
         _write(args.po, exporters.to_po_csv(result))
     if args.forecast:

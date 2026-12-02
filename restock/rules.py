@@ -256,7 +256,7 @@ def run_rules(plan: List[Dict[str, Any]], s: Dict[str, Any],
                     "Order the MOQ with a supplier that accepts smaller quantities, or drop the line.",
                     [sku]))
 
-        if p["case_pack"] > 0 and p["order_qty_unrounded"] > 0:
+        if p["case_pack"] > 1 and p["order_qty_unrounded"] > 0:
             waste = (p["order_qty"] - p["order_qty_unrounded"]) / max(p["order_qty"], 1.0)
             if waste > 0.2:
                 out.append(finding(
