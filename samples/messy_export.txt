@@ -1,0 +1,17 @@
+[Settings]
+review_date: 2026-12-01
+service_level: 0.95
+budget: 900
+
+[Items]
+sku|name|category|supplier|on_hand|on_order|unit_cost|sale_price|lead_time_days|daily_demand|history|moq|case_pack
+ITM-001|Pocket notebook|Stationery|Paperworks Co|40|-|1.80|4.50|7|2.0|2;2;3;1;2;2|10|10
+ITM-002|Pocket notebook|Stationery|Paperworks Co|n/a|-|1.80|4.50|7|1.0|1;0;2;1;1;1|-| -
+ITM-003|Desk lamp|Lighting|LightHouse Ltd|-|0|24.00|59.00|14|0.5|0;1;0;0;1;0|-| -
+ITM-004|Whiteboard marker pack|Stationery|Paperworks Co|8|20|3.20|7.99|5|1.5|1;2;1;1;2;1|6|6
+ITM-005|Desk lamp|Lighting|LightHouse Ltd|15|0|24.00|59.00|14|0.5|0;1;0;0;1;0|1|1
+ITM-006|Cable tie bag|Fixings|FastFix Ltd|22|0||2.50||2.0|2;2;1;2;2;2|10|10
+ITM-007|Sticky notes|Stationery|Paperworks Co|30|0|1.10|2.75|5||||5|5
+ITM-008|USB-C cable|Electrical||5|0|3.40|9.99|14|0.5|0;1;0;0;1;0|1|1
+ITM-001|Pocket notebook large|Stationery|Paperworks Co|12|0|2.40|6.00|7|1.5|1;2;1;1;2;1|10|10
+ITM-009|Desk organiser|Storage||0|0|-4.00|18.00|10|0.3|0;1;0;0;1;0|1|1

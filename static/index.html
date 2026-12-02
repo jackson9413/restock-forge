@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>restock-forge - inventory reorder planner</title>
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">RF</span>
+    <div>
+      <h1>restock-forge</h1>
+      <p>Inventory reorder, budget fit and purchase order planner. Runs entirely on your machine.</p>
+    </div>
+  </div>
+  <div class="topactions">
+    <span class="badge local">no API keys &middot; no network calls</span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="panel input-panel">
+    <div class="panel-head">
+      <h2>Brief</h2>
+      <div class="row gap">
+        <select id="profile" title="Review profile"></select>
+        <input id="budget" type="number" step="50" min="0" placeholder="budget override" title="Budget override" />
+      </div>
+    </div>
+    <div class="samples" id="samples"></div>
+    <textarea id="brief" spellcheck="false" placeholder="Paste an inventory brief here, or load a sample."></textarea>
+    <div class="row gap wrap">
+      <button id="analyze" class="primary">Build the plan</button>
+      <button id="save" class="ghost">Save run</button>
+      <span class="hint" id="status"></span>
+    </div>
+    <div class="exports">
+      <span class="label">Export</span>
+      <button class="ghost small" data-export="markdown">Markdown</button>
+      <button class="ghost small" data-export="json">JSON</button>
+      <button class="ghost small" data-export="po">Purchase order CSV</button>
+      <button class="ghost small" data-export="forecast">Forecast CSV</button>
+      <button class="ghost small" data-export="ics">Calendar</button>
+    </div>
+    <details class="help">
+      <summary>Brief format</summary>
+      <pre>[Settings]
+business_name: Kettle and Nail Hardware
+review_date: 2026-12-01
+service_level: 0.95
+budget: 4000
+holding_rate: 0.25
+order_cost: 25
+review_period_days: 7
+
+[Items]
+sku,name,category,supplier,on_hand,on_order,unit_cost,sale_price,lead_time_days,history,moq,case_pack,shelf_life_days
+HSE-001,Claw hammer,Hand tools,Summit Supply,24,0,12.50,29.99,7,1;2;1;0;2;1,1,1,</pre>
+      <p class="hint">History is a semicolon separated list of daily sales, oldest first. Column names are
+      forgiving: <code>stock</code>, <code>qty_on_hand</code>, <code>lead_time</code>, <code>velocity</code>
+      and <code>daily_sales_history</code> all work.</p>
+    </details>
+  </section>
+
+  <section class="panel results-panel" id="results">
+    <div class="empty" id="empty">
+      <h2>No plan yet</h2>
+      <p>Load a sample or paste a brief, then build the plan.</p>
+    </div>
+    <div id="output" class="hidden">
+      <div class="scoreblock">
+        <div class="score" id="score">0</div>
+        <div class="scoremeta">
+          <div class="verdict" id="verdict"></div>
+          <div class="hint" id="scoreline"></div>
+        </div>
+      </div>
+      <div class="axes" id="axes"></div>
+      <div class="cards" id="cards"></div>
+      <h3>Purchase order</h3>
+      <div class="tablewrap"><table id="po"><thead></thead><tbody></tbody></table></div>
+      <h3>Line detail</h3>
+      <div class="tablewrap"><table id="lines"><thead></thead><tbody></tbody></table></div>
+      <h3>Findings <span class="hint" id="findcount"></span></h3>
+      <div class="row gap wrap" id="filters"></div>
+      <div id="findings" class="findings"></div>
+      <h3>Fix plan</h3>
+      <div class="tablewrap"><table id="fix"><thead></thead><tbody></tbody></table></div>
+      <h3>Saved runs</h3>
+      <div id="runs" class="runs"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>restock-forge 1.0.0 &middot; standard library engine &middot; Flask + SQLite + vanilla JS</span>
+  <span>Nothing you paste leaves this machine.</span>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

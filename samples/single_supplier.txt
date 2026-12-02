@@ -1,0 +1,13 @@
+[Settings]
+business_name: Bridgeport Repair Depot
+review_date: 2026-12-01
+service_level: 0.90
+budget: 5000
+
+[Items]
+sku,name,supplier,on_hand,on_order,unit_cost,sale_price,lead_time_days,daily_demand,moq,case_pack
+RP-100,Brake pad set,Parts Direct,4,0,22.00,0,35,1.5,10,10
+RP-110,Oil filter,Parts Direct,12,0,6.50,0,35,2.0,20,20
+RP-120,Spark plug,Parts Direct,30,0,3.80,0,35,3.0,50,50
+RP-130,Alternator belt,Parts Direct,2,0,18.00,0,35,0.4,5,5
+RP-140,Coolant hose,Parts Direct,0,0,27.50,0,35,0.2,2,2

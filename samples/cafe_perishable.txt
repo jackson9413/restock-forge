@@ -1,0 +1,20 @@
+[Settings]
+business_name: Corner Slice Bakery
+review_date: 2026-12-01
+service_level: 0.90
+budget: 1200
+max_days_cover: 21
+holding_rate: 0.35
+order_cost: 15
+review_period_days: 7
+
+[Items]
+sku,name,category,supplier,on_hand,on_order,unit_cost,sale_price,lead_time_days,daily_demand,history,moq,case_pack,shelf_life_days
+BAK-010,Sourdough loaf,Bakery,Mill Street Bakery,5,0,3.20,7.50,1,,4;5;3;4;6;4;5;3;4;5;4;3;4;5,12,12,3
+BAK-020,Rye loaf,Bakery,Mill Street Bakery,2,0,3.80,8.50,1,,2;3;2;1;2;3;2;3;2;2;1;2;3;2,6,6,4
+BAK-030,Brioche buns tray,Bakery,Mill Street Bakery,6,0,8.50,19.00,1,,6;7;5;6;8;6;7;5;6;7;6;5;6;7,6,6,2
+FLR-100,Strong white flour,Ingredients,Bulk Foods Co,22,0,1.10,2.40,5,,5;4;6;5;5;4;5;6;4;5;5;6;5;4,25,25,
+FLR-110,Butter 250g,Ingredients,Dairy Direct,11,0,2.60,5.50,4,,3;3;2;3;4;3;2;3;3;2;3;3;2;3,12,12,30
+FLR-120,Dark chocolate 1kg,Ingredients,Bulk Foods Co,6,0,7.80,16.00,7,,1;1;2;1;1;1;2;1;1;1;1;2;1;1,4,4,180
+PKG-200,Paper bag medium,Packaging,PackRight,120,0,0.12,0.35,3,,30;28;32;30;29;31;30;28;30;30;32;29;30;30,100,100,
+PKG-210,Food-safe glove box,Packaging,PackRight,4,0,6.80,13.50,5,,1;1;0;1;1;1;1;0;1;1;1;0;1;1,4,4,

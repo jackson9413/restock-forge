@@ -1,0 +1,19 @@
+[Settings]
+business_name: Northgate Family Clinic
+review_date: 2026-12-01
+service_level: 0.97
+budget: 2600
+max_days_cover: 60
+holding_rate: 0.22
+order_cost: 40
+review_period_days: 7
+
+[Items]
+sku,name,category,supplier,on_hand,on_order,unit_cost,sale_price,lead_time_days,daily_demand,history,moq,case_pack,shelf_life_days
+CON-100,Nitrile gloves box,Consumables,MedSupply Direct,55,0,9.40,0,14,,2;2;3;2;2;1;2;3;2;2;2;3;2;2;2,10,10,
+CON-110,Surgical mask box,Consumables,MedSupply Direct,22,0,7.20,0,14,,1;1;1;2;1;1;1;1;2;1;1;1;1;1,5,5,
+CON-120,Alcohol prep pads box,Consumables,MedSupply Direct,38,0,3.10,0,21,,1;2;1;2;1;1;2;1;1;2;1;1;2;1,10,10,
+INJ-200,Saline flush 10ml,Injectables,MedSupply Direct,40,0,0.85,0,10,,4;3;5;4;4;3;4;5;4;3;4;4;5;4,50,50,
+INJ-210,Adhesive bandage pack,Injectables,MedSupply Direct,8,0,6.40,0,10,,1;1;1;0;1;1;1;1;1;1;1;1;1;1,5,5,
+PPR-300,A4 paper ream,Admin,Office Depot,22,0,4.10,0,5,,1;1;1;1;1;1;1;1;1;1;1;1;1;1,10,10,
+PPR-310,Toner cartridge,Admin,Office Depot,2,0,58.00,0,14,,0;1;0;1;0;1;1;0;1;0;1;0;1;0,1,1,

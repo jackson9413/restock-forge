@@ -1,0 +1,20 @@
+[Settings]
+business_name: Kettle & Nail Hardware
+review_date: 2026-12-01
+service_level: 0.95
+budget: 4000
+max_days_cover: 90
+holding_rate: 0.25
+order_cost: 25
+review_period_days: 7
+
+[Items]
+sku,name,category,supplier,on_hand,on_order,unit_cost,sale_price,lead_time_days,daily_demand,history,moq,case_pack,shelf_life_days
+HSE-001,Claw hammer,Hand tools,Summit Supply,24,0,12.50,29.99,7,,1;2;1;0;2;1;1;3;2;1;1;2;1;2,1,1,
+HSE-002,Screwdriver set,Hand tools,Summit Supply,18,0,9.75,22.50,7,,0;1;1;0;1;2;1;0;1;1;0;1;1;1,1,1,
+ELC-010,20m extension lead,Electrical,VoltEdge,24,0,18.00,44.00,10,,2;3;1;2;2;4;2;3;1;2;2;3;2;2,2,2,
+ELC-015,Outdoor socket,Electrical,VoltEdge,12,0,22.50,54.00,10,,1;0;1;0;1;1;0;1;0;0;1;1;0;1,1,1,
+FST-100,Wood screws box,Fixings,Fastenal Co,33,0,6.20,11.99,5,,7;6;8;5;7;6;6;7;5;6;7;6;8;6,5,10,
+FST-110,Wall plugs box,Fixings,Fastenal Co,25,0,4.10,8.50,5,,9;10;8;9;9;11;8;9;10;9;8;9;9;10,10,20,
+PNT-200,Interior emulsion 5L,Paint,ColourWorks,12,0,24.00,49.00,14,,2;1;1;2;1;1;2;1;1;2;1;1;2;1,1,1,
+PNT-205,Brush 100mm,Paint,ColourWorks,65,0,3.40,9.99,14,,2;2;3;2;2;1;2;2;3;2;2;2;1;2,6,6,
